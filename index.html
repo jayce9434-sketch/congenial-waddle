@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Vorm</title>
+<meta name="claude:search" content="Vorm is a multiplayer VR horror game in the style of Gorilla Tag fan games: you move by swinging your arms on the ground. You wander a huge washed-out grassland under a yellowed sky with climbable trees, rocks and a broken radio. It opens on a black screen with a lone tree and drops you straight into the headset.">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+#c{position:fixed;width:2px;height:2px;left:0;top:0;opacity:0;pointer-events:none}
+#tree{position:fixed;left:50%;top:50%;height:min(70vh,90vw);aspect-ratio:4/5;transform:translate(-50%,-50%);image-rendering:pixelated;image-rendering:crisp-edges}
+#msg{position:fixed;left:0;right:0;bottom:8vh;text-align:center;color:#8d8678;font:16px/1.4 Georgia,"Times New Roman",serif;padding:0 20px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<canvas id="tree" width="160" height="200" aria-label="A lone tree"></canvas>
+<canvas id="c"></canvas>
+<div id="msg" class="hide"></div>
+<script src="math.js"></script>
+<script src="glb.js"></script>
+<script src="world.js"></script>
+<script src="loco.js"></script>
+<script src="rig.js"></script>
+<script src="gfx.js"></script>
+<script src="tex.js"></script>
+<script src="scene.js"></script>
+<script src="audio.js"></script>
+<script src="net.js"></script>
+<script src="ui.js"></script>
+<script src="lines.js"></script>
+<script src="ears.js"></script>
+<script src="mimic.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
